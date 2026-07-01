@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# NOTE: *.meta files are intentionally tracked.
+# UPM packages require .meta files in the repository so GUIDs remain
+# stable when the package is installed by users via Package Manager.

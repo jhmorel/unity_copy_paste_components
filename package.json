@@ -1,0 +1,21 @@
+{
+  "name": "com.jhmorel.copypaste-components",
+  "version": "1.0.0",
+  "displayName": "Copy Paste Components",
+  "description": "Copy and paste Unity components with all serialized properties across different Unity instances and versions using a shared file-based clipboard.",
+  "unity": "2020.3",
+  "author": {
+    "name": "Javier Hernández Morel (jhmorel)",
+    "email": "jhmorel11art@gmail.com",
+    "url": "https://www.jhmorel.com"
+  },
+  "keywords": [
+    "editor",
+    "component",
+    "clipboard",
+    "copy",
+    "paste",
+    "workflow"
+  ],
+  "type": "tool"
+}
